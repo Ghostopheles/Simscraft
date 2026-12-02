@@ -1,3 +1,7 @@
+# v1.1.1
+
+- TOC bump
+
 # v1.1.0
 
 ## Added

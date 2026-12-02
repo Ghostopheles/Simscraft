@@ -1,4 +1,4 @@
-## Interface: 120100, 120105
+## Interface: 120105, 120107
 ## Title: |cffa6e329Simscraft|r
 ## Notes: Augments your housing experience with the highest-quality housing helpers.
 ## Author: Ghostopheles
